@@ -8,7 +8,7 @@ export const profile = {
   github: "https://github.com/Amardeep-Chouhan",
   linkedin: "https://www.linkedin.com/in/amardeep-chouhan-15482038a/",
   instagram: "https://www.instagram.com/chouhan_amar__",
-  resumeFileName: "Amardeep_Chouhan_Full_Stack_Developer.pdf",
+  resumeFileName: "Amardeep_Chouhan_Software_Developer_Resume.pdf",
 };
 
 export const roles = [
