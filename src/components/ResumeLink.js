@@ -1,6 +1,6 @@
 import React from "react";
 import { AiOutlineDownload } from "react-icons/ai";
-import resumePdf from "../Assets/Amardeep_Chouhan_Full_Stack_Developer.pdf";
+import resumePdf from "../Assets/Amardeep_Chouhan_Software_Developer_Resume.pdf";
 import { profile } from "../data/profile";
 
 export const resumeUrl = resumePdf;
