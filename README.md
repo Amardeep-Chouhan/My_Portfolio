@@ -97,7 +97,7 @@ npm start
 
 - Personal links, contact details and hero roles: `src/data/profile.js`
 - Projects (add `demoLink` only when a real live URL exists): `src/data/projects.js`
-- Resume: replace `src/Assets/Amardeep_Chouhan_Full_Stack_Developer.pdf` (the Resume page and every
+- Resume: replace `src/Assets/Amardeep_Chouhan_Software_Developer_Resume.pdf` (the Resume page and every
   download button pick it up automatically)
 
 ## 🛠 Build for Production
