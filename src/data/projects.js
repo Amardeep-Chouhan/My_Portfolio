@@ -17,7 +17,7 @@ const projects = [
       "AI-powered code review platform that analyzes GitHub pull requests and delivers contextual, actionable feedback. Uses Gemini, RAG and event-driven workflows to flag code issues and speed up reviews.",
     tags: ["Next.js", "TypeScript", "Gemini", "RAG", "Prisma", "PostgreSQL"],
     ghLink: "https://github.com/Amardeep-Chouhan/CodeGecko---Code-Review-Platform",
-    demoLink: "https://coderabbit-flame.vercel.app/",
+    demoLink: "https://codegecko-code-review-platform.onrender.com/",
   },
   {
     id: "trovato",
