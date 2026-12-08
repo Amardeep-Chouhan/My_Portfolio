@@ -14,15 +14,18 @@ function AboutCard() {
         Hi, I'm <span className="purple">Amardeep Chouhan</span> from{" "}
         <span className="purple">Bhopal, India</span>.
       </p>
-      <p>
-        I'm a <span className="purple">Full-Stack Web Developer</span> with
-        hands-on experience building scalable, production-ready web
-        applications using{" "}
-        <span className="purple">
-          React, Node.js, TypeScript, PostgreSQL and MongoDB
-        </span>
-        .
-      </p>
+          <p>
+            I'm a <span className="purple">Full-Stack Developer</span> with
+            hands-on experience building scalable, production-ready web
+            applications using{" "}
+            <span className="purple">
+              React, Next.js, Node.js, TypeScript, Python, FastAPI,
+              PostgreSQL, and MongoDB
+            </span>
+            . I'm also passionate about{" "}
+            <span className="purple">Generative AI</span> and building
+            intelligent, reliable solutions to real-world problems.
+          </p>
       <p>
         I hold a B.Tech in <span className="purple">Information Technology (IoT)</span>{" "}
         from{" "}
