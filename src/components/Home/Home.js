@@ -29,9 +29,7 @@ function Home() {
                 <Type />
               </div>
               <p className="hero-summary">
-                I build full-stack web applications with React, Next.js, Node.js
-                and TypeScript — from a real-time chat app to an AI-powered code
-                review platform.
+                I build full-stack web applications using React, Next.js, Node.js, TypeScript, Python, and FastAPI. My projects range from real-time chat applications to scalable backend systems and AI-powered platforms, leveraging Generative AI to solve real-world problems.
               </p>
 
               <ul className="chip-list" aria-label="Core stack">
