@@ -14,10 +14,15 @@ function Home2() {
             </h2>
             <p>
               I'm a full-stack developer from Bhopal who enjoys turning ideas
-              into reliable products. I mostly build with{" "}
-              <strong className="purple">Node.js</strong> and modern frameworks
-              like <strong className="purple">React</strong> and{" "}
-              <strong className="purple">Next.js</strong>.
+              into reliable products. I build with{" "}
+              <strong className="purple">Node.js</strong>,{" "}
+              <strong className="purple">React</strong>,{" "}
+              <strong className="purple">Next.js</strong>,{" "}
+              <strong className="purple">TypeScript</strong>,{" "}
+              <strong className="purple">Python</strong>, and{" "}
+              <strong className="purple">FastAPI</strong>, with a growing focus on{" "}
+              <strong className="purple">Generative AI</strong> and building
+              scalable, intelligent applications.
             </p>
             <p>
               Through internships at{" "}
