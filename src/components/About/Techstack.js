@@ -14,13 +14,17 @@ import Python from "../../Assets/TechIcons/Python.svg";
 import Tailwind from "../../Assets/TechIcons/Tailwind.svg";
 import MUI from "../../Assets/TechIcons/MUI.svg";
 import Postman from "../../Assets/TechIcons/Postman.svg";
+import Fastapi from "../../Assets/TechIcons/FastAPI.svg"
+import Langchain from "../../Assets/TechIcons/Langchain--Streamline-Simple-Icons.svg"
 
 const skills = [
   { name: "C++", icon: C },
   { name: "Python", icon: Python },
   { name: "JavaScript", icon: Javascript },
   { name: "TypeScript", icon: Typescript },
+  { name: "FastAPI", icon: Fastapi },
   { name: "Node.js", icon: Node },
+  { name: "Langchain", icon: Langchain },
   { name: "React.js", icon: ReactIcon },
   { name: "Next.js", Icon: SiNextdotjs },
   { name: "Redux", icon: Redux },
