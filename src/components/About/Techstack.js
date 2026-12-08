@@ -17,6 +17,7 @@ import Postman from "../../Assets/TechIcons/Postman.svg";
 
 const skills = [
   { name: "C++", icon: C },
+  { name: "Python", icon: Python },
   { name: "JavaScript", icon: Javascript },
   { name: "TypeScript", icon: Typescript },
   { name: "Node.js", icon: Node },
@@ -26,7 +27,6 @@ const skills = [
   { name: "MongoDB", icon: Mongo },
   { name: "PostgreSQL", icon: SQL },
   { name: "Redis", icon: Redis },
-  { name: "Python", icon: Python },
   { name: "Tailwind CSS", icon: Tailwind },
   { name: "Material UI", icon: MUI },
   { name: "Git", icon: Git },
