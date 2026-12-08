@@ -13,14 +13,17 @@ export const profile = {
 
 export const roles = [
   "Full-Stack Developer",
+  "Pyhton & Gen-AI Developer",
   "MERN Stack Developer",
   "Next.js & TypeScript Developer",
 ];
 
 export const coreStack = [
+  "Python",
   "React",
   "Next.js",
   "Node.js",
+  "FastAPI",
   "TypeScript",
   "MongoDB",
   "PostgreSQL",
