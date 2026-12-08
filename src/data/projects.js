@@ -5,9 +5,22 @@ import codemeet from "../Assets/Projects/codemeet.webp";
 import githubAnalyzer from "../Assets/Projects/github-analyzer.webp";
 import authEngine from "../Assets/Projects/authengine.webp";
 import datalens from "../Assets/Projects/datalens.webp";
+import pulsetrack from "../Assets/Projects/pulsetrack-cover.png";
 
 // Add `demoLink` only when a real, working live URL exists.
 const projects = [
+{
+  id: "pulsetrack",
+  title: "PulseTrack",
+  subtitle: "Multi-Site Web Analytics Platform",
+  image: pulsetrack,
+  description:
+    "Privacy-focused analytics for verified websites. Track page views, returning visitors, engagement, traffic sources and conversion funnels with a lightweight JavaScript tracker.",
+  tags: ["FastAPI", "React", "PostgreSQL", "Redis", "Celery", "TypeScript"],
+  ghLink: "https://github.com/Amardeep-Chouhan/Pulse_Tracker",
+  demoLink: "https://pulse-tracker-3nxr.onrender.com/",
+},
+  
   {
     id: "codegecko",
     title: "CodeGecko",
